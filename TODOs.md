@@ -1,0 +1,6 @@
+- Check that Coffeescript repo tests still pass when formatting source and tests (with a variety of options)
+- Try the same with other existing large open-source Coffeescript repos?
+- Run tests using `AST_COMPARE`
+- Add README
+- Get necessary changes to Prettier merged
+- Get added to "official" Prettier plugins
